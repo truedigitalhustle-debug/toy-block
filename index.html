@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TOY BLOCK — The Lost Tapes Prompts | True Digital Hustle</title>
+<meta name="description" content="Every prompt behind Toy Block: five reference images and one 45-second Happy Wan prompt. Free, no email.">
+<meta property="og:title" content="TOY BLOCK — Free Prompts">
+<meta property="og:description" content="A plush uncle, plastic army men and a real raccoon on a 2003 Chicago block. Every prompt is here. Free, no email.">
+<meta property="og:image" content="poster.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=JetBrains+Mono:wght@400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0a09;--card:#171412;--line:#2a2521;--ink:#f3ede4;--mute:#a79d90;--gold:#e0a84a;--gold2:#f2c775;--purple:#6c2bd9}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.65;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;background:radial-gradient(ellipse at 50% -10%,rgba(224,168,74,.12),transparent 55%),repeating-linear-gradient(0deg,transparent 0 39px,rgba(255,255,255,.015) 39px 40px),repeating-linear-gradient(90deg,transparent 0 39px,rgba(255,255,255,.015) 39px 40px);pointer-events:none;z-index:0}
+main{position:relative;z-index:1}
+.mono{font-family:"JetBrains Mono",monospace;letter-spacing:.18em;text-transform:uppercase;font-size:.72rem}
+.wrap{max-width:920px;margin:0 auto;padding:0 22px}
+section{padding:92px 0;border-top:1px solid var(--line)}
+h1{font-family:"Playfair Display",serif;font-weight:900;font-size:clamp(2.4rem,7.5vw,4.6rem);line-height:1.03;margin:.25em 0;letter-spacing:-.01em}
+h2{font-family:"Playfair Display",serif;font-weight:700;font-size:clamp(1.7rem,4vw,2.5rem);margin:.15em 0 .5em;line-height:1.15}
+h3{font-family:"Playfair Display",serif;font-size:1.3rem;margin:.7em 0 .3em}
+p{color:var(--mute)}
+p.lead{font-size:1.08rem;color:var(--ink)}
+.eyebrow{color:var(--gold);margin-bottom:14px}
+.hero{min-height:88vh;display:flex;align-items:center;border-top:0;padding:70px 0}
+.btn{display:inline-block;background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1a1206;font-family:"JetBrains Mono",monospace;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;padding:18px 34px;border-radius:999px;text-decoration:none;font-weight:600;box-shadow:0 10px 40px rgba(224,168,74,.22)}
+.btn.ghost{background:transparent;color:var(--gold);border:1px solid var(--gold);box-shadow:none}
+.video{max-width:640px;margin:34px auto 0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#000;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.video video{display:block;width:100%}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin:18px 0}
+.card .head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:10px}
+.tag{font-family:"JetBrains Mono",monospace;font-size:.68rem;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);background:rgba(224,168,74,.1);border:1px solid rgba(224,168,74,.3);padding:5px 10px;border-radius:5px;white-space:nowrap}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}
+.meta span{font-family:"JetBrains Mono",monospace;font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);border:1px solid var(--line);padding:5px 10px;border-radius:5px}
+pre{background:#0d0c0b;border:1px solid var(--line);border-radius:10px;padding:18px;font-family:"JetBrains Mono",monospace;font-size:.78rem;line-height:1.6;color:#d9d1c5;white-space:pre-wrap;word-wrap:break-word;margin:0;max-height:340px;overflow:auto}
+pre.open{max-height:none}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+button{cursor:pointer;font-family:"JetBrains Mono",monospace;font-size:.72rem;letter-spacing:.15em;text-transform:uppercase;border-radius:8px;padding:12px 18px;border:1px solid var(--gold);background:transparent;color:var(--gold)}
+button.primary{background:var(--gold);color:#1a1206}
+button.copied{background:#1f7a3c;border-color:#1f7a3c;color:#fff}
+.steps{counter-reset:s;display:grid;gap:12px}
+.step{display:grid;grid-template-columns:46px 1fr;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}
+.step::before{counter-increment:s;content:counter(s,decimal-leading-zero);font-family:"JetBrains Mono",monospace;color:var(--gold);font-size:1.1rem;padding-top:3px}
+.step b{display:block;color:var(--ink)}
+.step span{color:var(--mute);font-size:.94rem}
+.tip{border-left:3px solid var(--gold);padding:6px 0 6px 16px;margin:16px 0;color:var(--ink)}
+.tip span{color:var(--mute)}
+.big{background:linear-gradient(180deg,rgba(108,43,217,.2),rgba(108,43,217,.05));border:1px solid rgba(108,43,217,.5);border-radius:16px;padding:30px;margin:26px 0}
+.big h3{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:9px 15px;font-size:.92rem}
+.center{text-align:center}
+.stat{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px;margin:24px 0}
+.stat div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;text-align:center}
+.stat b{display:block;font-family:"Playfair Display",serif;font-size:2rem;color:var(--gold)}
+.stat span{font-family:"JetBrains Mono",monospace;font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+footer{padding:60px 0 46px;text-align:center;border-top:1px solid var(--line)}
+footer .mono{color:var(--mute);letter-spacing:.12em}
+@media(max-width:700px){section{padding:62px 0}.video{max-width:100%}}
+.refimg{display:block;width:100%;border-radius:10px;border:1px solid var(--line);margin:4px 0 14px}
+@media(max-width:700px){section{padding:62px 0}.video{max-width:100%}}
+</style>
+</head>
+<body>
+<main>
+
+<section class="hero">
+<div class="wrap center">
+<div class="mono eyebrow">True Digital Hustle · The Lost Tapes</div>
+<h1>TOY BLOCK.<br>A RACCOON STOLE THE HOT DOGS.</h1>
+<p class="lead" style="max-width:620px;margin:0 auto 10px">No actors. No camera. No toys. 5 pictures and one prompt.</p>
+<p style="max-width:620px;margin:0 auto 30px">A plush uncle at the grill, green army men shooting dice, a muscle doll, a plush ice cream truck and one real raccoon, all on a 2003 Chicago block. Here's every prompt, word for word, plus the one fix that saved the joke. Free, no email.</p>
+<a class="btn" href="#prompts">Get the prompts ↓</a>
+<div style="margin-top:16px"><a class="mono" href="#deal" style="color:var(--gold);text-decoration:none;border:1px solid rgba(224,168,74,.4);border-radius:999px;padding:8px 16px;display:inline-block">Higgsfield: up to 50% off for 3 hours through my link ↓</a></div>
+<div class="video"><video controls playsinline preload="metadata" poster="poster.jpg" src="toyblock.mp4"></video></div>
+<div class="mono" style="margin-top:14px;color:var(--mute)">The result · 45 seconds · Happy Wan on Higgsfield · one generation</div>
+</div>
+</section>
+
+<section id="method">
+<div class="wrap">
+<div class="mono eyebrow">The method</div>
+<h2>Toys in a real world. Shot like nobody's joking.</h2>
+<p>The whole trick is contrast: felt, fur and plastic characters living on a completely real street, filmed like a boring home video. Nobody in the video thinks anything is funny. That's what makes it funny.</p>
+<div class="steps">
+<div class="step"><div><b>Make the block.</b><span>One location image. Every shot gets locked to it, so the street never changes.</span></div></div>
+<div class="step"><div><b>Make a reference for every toy.</b><span>Gray studio background, full body plus a close-up. Real fabric and plastic textures, not cartoon.</span></div></div>
+<div class="step"><div><b>Write it like a mockumentary.</b><span>Short shots with hard cuts, one deadpan line per character, and one misunderstanding as the payoff.</span></div></div>
+<div class="step"><div><b>Generate one 45-second video.</b><span>Happy Wan, 9:16, 720p. Attach all five images in order: block, Unc, dice crew, Big Stitch, truck.</span></div></div>
+<div class="step"><div><b>Make it look like 2003.</b><span>Fade the colors a little, add grain, an orange date stamp and captions in the edit.</span></div></div>
+</div>
+<div class="stat">
+<div><b>5</b><span>Reference images</span></div>
+<div><b>1</b><span>Video prompt</span></div>
+<div><b>9</b><span>Shots</span></div>
+<div><b>45s</b><span>Final video</span></div>
+</div>
+</div>
+</section>
+
+<section id="prompts">
+<div class="wrap">
+<div class="mono eyebrow">Step 1 · The block and the cast</div>
+<h2>Five reference images</h2>
+<p>Generate each one, then upload them to the video in this exact order so they become @Image1 to @Image5.</p>
+<div class="card">
+<div class="head"><h3 style="margin:0">The block</h3><span class="tag">@Image1</span></div>
+<img class="refimg" src="ref-1-block.jpg" alt="The block reference" loading="lazy">
+<div class="meta"><span>Higgsfield</span><span>GPT Image 2.6</span><span>16:9</span></div>
+<pre>Photoreal summer afternoon on a residential block on Chicago&#x27;s South Side in July 2003: rows of red-brick two-flat houses with stone stoops and short chain-link fences, cracked concrete sidewalk, an open fire hydrant spraying water into the street, a few parked late-1990s cars along the curb including a burgundy 1997 four-door sedan, a black charcoal kettle grill and a folding table with paper plates set up on the parkway grass, power lines and big leafy shade trees, warm hazy late-afternoon light. Looks like a frame from a 2003 consumer MiniDV camcorder: slightly washed-out colors, soft detail, light video noise. No people, no text, no logos, no signs.</pre>
+<div class="actions"><button class="primary" data-copy>Copy prompt</button><button data-expand>Expand</button></div>
+</div>
+<div class="card">
+<div class="head"><h3 style="margin:0">Unc</h3><span class="tag">@Image2</span></div>
+<img class="refimg" src="ref-2-unc.jpg" alt="Unc reference" loading="lazy">
+<div class="meta"><span>Higgsfield</span><span>Seedream 5.5</span><span>16:9</span></div>
+<pre>Character reference sheet on a plain medium-gray studio background, two panels side by side: left panel a full-body front view, right panel a close-up of the head and shoulders. The character is a life-size handmade plush toy uncle: round chubby body made of caramel-brown felt with visible black zigzag stitching along every seam, a big bushy black yarn mustache, small shiny black button eyes, a soft stitched felt mouth that can open, a white ribbed knit tank top, a red-and-white checkered cloth apron, baggy navy corduroy shorts, white tube socks and black slide sandals, holding metal grill tongs in his right hand. Warm, tired, unbothered expression. Realistic fabric and felt textures, studio product photography, even soft lighting. No text.</pre>
+<div class="actions"><button class="primary" data-copy>Copy prompt</button><button data-expand>Expand</button></div>
+</div>
+<div class="card">
+<div class="head"><h3 style="margin:0">The Dice Crew</h3><span class="tag">@Image3</span></div>
+<img class="refimg" src="ref-3-dice-crew.jpg" alt="The Dice Crew reference" loading="lazy">
+<div class="meta"><span>Higgsfield</span><span>GPT Image 2.6</span><span>16:9</span></div><p>This prompt rebuilds the crew in the same style. Four body types in one image is what makes the jokes work; the round one with the mustache gets the best lines.</p>
+<pre>Studio product photo on a plain medium-gray background: four life-size classic green plastic toy army men standing in a row, all molded from the same olive-green plastic with visible mold seams and a matte sheen, each holding a plastic rifle: one extremely skinny and tall, one short and round with a big belly and a thick mustache, one huge bodybuilder with giant arms, and one regular soldier. Each wears the classic helmet, boots and fatigues sculpted into the plastic. Realistic plastic texture, soft even lighting. No text.</pre>
+<div class="actions"><button class="primary" data-copy>Copy prompt</button><button data-expand>Expand</button></div>
+</div>
+<div class="card">
+<div class="head"><h3 style="margin:0">Big Stitch</h3><span class="tag">@Image4</span></div>
+<img class="refimg" src="ref-4-big-stitch.jpg" alt="Big Stitch reference" loading="lazy">
+<div class="meta"><span>Higgsfield</span><span>Seedream 5.5</span><span>16:9</span></div><p>This prompt rebuilds Big Stitch in the same style.</p>
+<pre>Character reference sheet on a plain medium-gray studio background, two panels: left a full-body front view, right a close-up of the head. A life-size handmade plush doll with a huge bodybuilder physique made of off-white fuzzy felt, black cross-stitch seams down the chest and across the muscles, a perfectly round head, two dark navy button eyes with smudged stitching around them, a wide embroidered grin with pink teeth and a metal zipper running diagonally across the face, and a striped heart patch stitched on the chest. Realistic felt texture, studio product photography, even soft lighting. No text.</pre>
+<div class="actions"><button class="primary" data-copy>Copy prompt</button><button data-expand>Expand</button></div>
+</div>
+<div class="card">
+<div class="head"><h3 style="margin:0">The ice cream truck</h3><span class="tag">@Image5</span></div>
+<img class="refimg" src="ref-5-truck.jpg" alt="The ice cream truck reference" loading="lazy">
+<div class="meta"><span>Higgsfield</span><span>GPT Image 2.6</span><span>16:9</span></div>
+<pre>Reference image on a plain light-gray studio background: a full-size ice cream truck made entirely of plush fabric, three-quarter front view. Boxy 1990s step-van shape covered in soft pink, rose and white fuzzy faux fur in a cloud-camo pattern, puffy stitched seams, satin raspberry-pink windows, a big plush soft-serve ice cream cone sculpture on the roof, stuffed round wheels with felt hubcaps, a plush service window with a little awning on the side. Realistic fabric textures, studio product photography, soft even lighting. No text, no logos, no letters, no numbers.</pre>
+<div class="actions"><button class="primary" data-copy>Copy prompt</button><button data-expand>Expand</button></div>
+</div>
+</div>
+</section>
+
+<section id="video">
+<div class="wrap">
+<div class="mono eyebrow">Step 2 · The video</div>
+<h2>One prompt. 45 seconds.</h2>
+<p>Attach the five images in order. Write the @Image tags with a plain space on each side so the panel links them to your uploads.</p>
+<div class="card">
+<div class="head"><h3 style="margin:0">Toy Block · Tape 1</h3><span class="tag">Happy Wan</span></div>
+<div class="meta"><span>Higgsfield</span><span>Happy Wan</span><span>9:16</span><span>720p</span><span>45 seconds</span><span>Audio on</span></div>
+<pre>A 45-second deadpan mockumentary filmed on a 2003 consumer MiniDV camcorder at a summer block party on the street in @Image1 . Life-size toys live on this block as if they were ordinary neighbors. Multi-shot with hard cuts, handheld the whole time, shot by an unseen neighbor holding the camcorder. Nobody acknowledges that anything is funny.
+
+The location is @Image1 and stays locked to it in every shot: the same red-brick two-flats, chain-link fence, cracked sidewalk, kettle grill and folding table on the parkway, open fire hydrant spraying, and the burgundy sedan at the curb. [Unc] is the plush uncle from @Image2 . [Dice Crew] are the four green plastic army men from @Image3 : the skinny one, the round one with the mustache, the muscular one and the regular one. [Big Stitch] is the muscular stitched plush doll from @Image4 . [Truck] is the plush ice cream truck from @Image5 . [Raccoon] is a real, ordinary raccoon. Every character keeps exactly the look, proportions, materials and clothing of its reference in every shot.
+
+Camera: cheap 2003 camcorder, handheld, slightly washed-out colors, soft detail, light video noise and interlacing, auto-exposure that pumps when it points at the sun, clumsy zooms that overshoot, the operator&#x27;s breathing close to the mic. The frame bobs with every step and whip-pans late to catch the action.
+
+Shot 1 (00:00-00:04): Close on Unc at the kettle grill on the parkway of @Image1 . A fireball of flame bursts up from the grill right in his face and the tip of his yarn mustache smokes. He does not flinch. Unc says flatly, still flipping a hot dog: &quot;That&#x27;s seasoning.&quot; Lip sync.
+
+Shot 2 (00:04-00:09): Hard cut. The camcorder walks down the sidewalk of @Image1 . Water from the open hydrant arcs across the street. Truck rolls by slowly at the curb, its jingle playing tinny and out of tune. On the curb, Dice Crew crouch in a circle shooting dice against the curb.
+
+Shot 3 (00:09-00:14): Low handheld shot at the curb. The skinny army man rolls and throws both arms up. The round army man with the mustache slaps the concrete and points at the dice, which are slightly melted and soft from the heat. Round army man says, offended: &quot;Them dice is melting, man!&quot; Lip sync. The others nod slowly.
+
+Shot 4 (00:14-00:18): Hard cut back to the grill. Raccoon jumps onto the folding table, grabs the whole plate of hot dogs in its mouth and runs off down the sidewalk. Unc turns his head slowly toward the camera, tongs in hand, and says calmly: &quot;Nah.&quot; Lip sync.
+
+Shot 5 (00:18-00:22): Hard cut. On a stone stoop in @Image1 , Big Stitch stands up slowly, cracks his neck, and sprints after Raccoon. The camcorder runs after him, the frame bouncing hard, catching only flashes of his back.
+
+Shot 6 (00:22-00:29): Hard cut. Long zoomed-in shaky shot from across the street. Behind the burgundy sedan, only Big Stitch&#x27;s upper body and kicking legs are visible: he spins on the ground, flails, kicks his legs in the air, rolls side to side. Raccoon is completely hidden behind the car. On the sidewalk, Dice Crew and Unc watch, think he is breakdancing, start clapping on beat; the muscular army man presses play on a silver boombox and a 2003 hip-hop beat starts; the skinny army man jumps in and tries a windmill next to the car.
+
+Shot 7 (00:29-00:36): Hard cut. Big Stitch rises from behind the sedan holding Raccoon high above his head with both arms like a championship trophy. Raccoon is still calmly eating a hot dog. The boombox cuts off. Total silence except the hydrant. Everyone freezes mid-clap.
+
+Shot 8 (00:36-00:41): Hard cut. The camcorder crash-zooms onto the round army man with the mustache, who keeps staring and says quietly, sincerely: &quot;That&#x27;s a good dance though.&quot; Lip sync.
+
+Shot 9 (00:41-00:45): Hard cut. Unc steps right up to the camcorder, his felt face filling the frame, smoke still curling off his mustache, and says flatly: &quot;Put that on the tape.&quot; Lip sync. He reaches for the lens and the picture cuts to blue screen.
+
+Sound: raw on-camera camcorder audio: summer street ambience, the hydrant hissing, grill sizzle and the whoosh of the flare-up, dice clattering on concrete, the ice cream truck jingle, sneakers on pavement, the boombox beat in Shot 6 only, the operator&#x27;s breathing and handling noise. No narrator, no score, no other music.
+
+Style and mood: realistic 2003 home-video footage, photoreal summer street, toys rendered with real felt, plastic and fur textures matched to their references, natural late-afternoon light matched to @Image1 . Deadpan, wholesome, absurd comedy.
+
+Negative prompt list: no subtitles, captions, date stamps or on-screen text, no watermarks, no logos, no narrator, no blood, no gore, no weapons fired, no extra characters beyond the ones listed, no humans, no changes to the designs in @Image2 @Image3 @Image4 or @Image5 , no raccoon visible in Shot 6, no smooth stabilized camera, no slow motion, no cinematic color grading.</pre>
+<div class="actions"><button class="primary" data-copy>Copy prompt</button><button data-expand>Expand</button></div>
+</div>
+</div>
+</section>
+
+<section id="tips">
+<div class="wrap">
+<div class="mono eyebrow">What I learned</div>
+<h2>Four things that made it work</h2>
+<div class="tip"><b>Hide the punchline.</b> <span>In my first take the raccoon wandered around in plain view while everyone thought Big Stitch was breakdancing, which killed the reveal. I regenerated just that one shot and cut it in. Always watch your joke shot frame by frame.</span></div>
+<div class="tip"><b>Lock everything to one location image.</b> <span>Say "stays locked to it in every shot" and name the fixtures (the grill, the hydrant, the burgundy car). That's what keeps nine shots looking like one street.</span></div>
+<div class="tip"><b>Keep the lines tiny.</b> <span>"That's seasoning." "Nah." Short, flat lines lip-sync cleanly and land harder than a joke that explains itself.</span></div>
+<div class="tip"><b>Do the 2003 look in the edit.</b> <span>The model makes it clean and modern. Fade the color slightly, add grain, a date stamp and captions afterward, and it reads as a found tape.</span></div>
+</div>
+</section>
+
+<section id="deal">
+<div class="wrap">
+<div class="mono eyebrow">The tool</div>
+<h2>Made entirely on Higgsfield</h2>
+<div class="big">
+<h3>Happy Wan + GPT Image + Seedream</h3>
+<p style="color:var(--ink)">The block, the toys and the 45-second video all came out of Higgsfield. Happy Wan is the model that turns one long prompt and five images into a full multi-shot scene with voices and sound.</p>
+<p style="color:var(--ink)">Log in through my link and you unlock Higgsfield's personal referral discount of <b>up to 50% off</b>, active for <b>three hours</b> from the moment you log in. Your exact price shows on the pricing page after you log in, so pick your plan right away.</p>
+<p style="margin-bottom:0"><a class="btn" href="https://higgsfield.ai?fpr=tdh" target="_blank" rel="noopener">Try Higgsfield ↗</a></p>
+</div>
+<p style="font-size:.85rem">Prices and offers are set by Higgsfield and can change or end at any time. Check the pricing page before you buy.</p>
+</div>
+</section>
+
+<section id="start" class="center">
+<div class="wrap">
+<div class="mono eyebrow">Your turn</div>
+<h2>Make your own block.</h2>
+<p style="max-width:600px;margin:0 auto 32px">Swap in your own toys, your own street, your own neighborhood drama. Tag me when you post it. Tape 2 is coming.</p>
+<a class="btn" href="https://www.instagram.com/truedigitalhustle" target="_blank" rel="noopener">Follow @truedigitalhustle ↗</a>
+<a class="btn ghost" href="https://higgsfield.ai?fpr=tdh" target="_blank" rel="noopener" style="margin:14px 0 0">Make it on Higgsfield ↗</a>
+</div>
+</section>
+
+</main>
+<footer>
+<div class="wrap">
+<div class="mono">Built by True Digital Hustle — AI prompts. Cinematic workflows. No boring content.</div>
+<div class="mono" style="margin-top:8px">Contains affiliate links to Higgsfield. I only link tools I actually used to make what's on this page.</div>
+<div class="mono" style="margin-top:8px">© 2026 True Digital Hustle</div>
+</div>
+</footer>
+<script>
+document.querySelectorAll('[data-copy]').forEach(b=>{b.addEventListener('click',async()=>{const pre=b.closest('.card').querySelector('pre');try{await navigator.clipboard.writeText(pre.innerText)}catch(e){const r=document.createRange();r.selectNodeContents(pre);const s=getSelection();s.removeAllRanges();s.addRange(r);document.execCommand('copy');s.removeAllRanges()}const t=b.textContent;b.textContent='Copied ✓';b.classList.add('copied');setTimeout(()=>{b.textContent=t;b.classList.remove('copied')},1800)})});
+document.querySelectorAll('[data-expand]').forEach(b=>{b.addEventListener('click',()=>{const pre=b.closest('.card').querySelector('pre');pre.classList.toggle('open');b.textContent=pre.classList.contains('open')?'Collapse':'Expand'})});
+</script>
+</body>
+</html>
